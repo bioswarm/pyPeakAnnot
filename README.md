@@ -64,25 +64,9 @@ Main options:
 - `--add-gene-annotation`
 - `--output FILE`
 
-## Validation
-
-The single-file script is covered by local Python tests and
-R-backed compatibility tests against ChIPseeker.
-
-Current validation includes:
-
-- default transcript-level annotation
-- `sameStrand`
-- `ignoreOverlap`
-- `ignoreUpstream`
-- `ignoreDownstream`
-- `overlap="all"`
-- negative-strand promoter behavior
-- wider `tssRegion` handling
-- object helpers like `subset`, `drop_anno`, and `combine_csanno`
 
 
-## Upstream Background
+## Background
 
 The original R/Bioconductor package is ChIPseeker by Guangchuang Yu and
 contributors. This repository still contains the original R package
